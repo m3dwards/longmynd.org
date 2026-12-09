@@ -2,6 +2,10 @@
 title: Weather from 7th December
 date: 2026-12-07T09:44:06.339Z
 ---
+Friday might be ok to fly, but at present not soarable, so top to bottoms an option for those needing to get out.
+
+\---------------------------------------------
+
 Tuesday (today), small chance of the Mynd being suitable this morning before the rain, but caution as the forecast winds higher up are due to be too much, depends just how high cloudbase gets as well.
 
 \-------------------------
