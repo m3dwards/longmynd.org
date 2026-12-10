@@ -70,8 +70,6 @@ Pilots where possible should try to avoid flying close to students or low over s
 
 **December:   Sat 5th, Sat,12th, Sat 19th, Mon 28th**
 
-**January:       Sat 2nd, Sat 9th, Sat 16th, Sat 23rd**
-
-**February:     To be advised**
+**January:       Sat 2nd, Sat 9th, Sat 16th, Sat 23rd, Sat 30th**
 
 **GYMKHANAS** also take place in fields below the take–offs, so be aware and do not over fly these events.
