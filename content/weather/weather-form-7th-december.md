@@ -2,6 +2,12 @@
 title: Weather from 7th December
 date: 2026-12-07T09:44:06.339Z
 ---
+Today (Friday looks a little better than forecast so could be soarable - top of Lawley maybe best.
+
+Hang Gliding day for the Mynd on Sunday by current forecast.
+
+\-------
+
 Friday might be ok to fly, but at present not soarable, so top to bottoms an option for those needing to get out.
 
 \---------------------------------------------
