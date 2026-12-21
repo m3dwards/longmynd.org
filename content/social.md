@@ -1,5 +1,5 @@
 ---
-title: LMSC Xmas Dinner
+title: LMSC Reserve Re-Pack Training Day
 date: 2024-06-17T10:27:47.263Z
 ---
 <!--StartFragment-->
