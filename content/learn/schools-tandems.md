@@ -39,4 +39,8 @@ pageItems:
 ---
 W﻿e are blessed with a two great schools at the LMSC.\
 \
-Any school wishing to complete the final stages of CP training at the Long Mynd must comply with the prevailing rules of the club.
+The schools sometimes use tandems as part of their training and can also supply contact details for Air Experience pilots who are trained and insured to fly with passengers.\
+\
+In our area Danny Taylor of Shropshire Paragliding offers such services. He can be contacted via his website: www.shropshireparagliding.co.uk\
+\
+Any school wishing to complete the final stages of CP training at the Long Mynd must check the site rules carefully to ensure that they can comply with the club's prevailing rules and that their insurance arrangements will be unaffected.
