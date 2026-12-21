@@ -4,12 +4,12 @@ date: 2024-06-17T10:27:47.263Z
 ---
 <!--StartFragment-->
 
-Dear Members and Friends
+Dear LMSC Club Members,
+
+The booking window is open for the LMSC repack training event which is to be held on Sun 21st Feb at Wrockwardine near Telford.\
+\
+For more information or to reserve a okace please contact Jon Mills via WhatsApp message 07703360593, or via email using *jon.marie.pierre {at} hotmail.co.uk*.
 
 <!--EndFragment-->
 
-LMSC 2025 Xmas Do Kings Arms  Thursday 11th December
-
-This is held at Kings Arms, Church Stretton from 7pm. 53 High St, Church Stretton SY6 6BY
-
-![](/img/xmas-2025-menu.jpg)
+![](/img/repack-2027.jpg)
