@@ -16,31 +16,27 @@ pageItems:
       Current promotions:
 
 
-      ![](/img/leavesley-promo-1.jpeg)
+      ![]()
 
 
       ![](/img/leavesley-promo-2.jpeg)
-  - title: Evolution Paramotoring & Paragliding
-    description: >
-      Evolution is run by Dave Manning, offering full beginner courses in
-      paramotoring and paragliding, along with tandem experience flights and
-      pilot development training. 
-
-
-      07817 484930
-
-
-      [https://flyevolution.co.uk](https://flyevolution.co.uk/)
-  - title: Airways Airsports
+  - title: Elevate Paragliding
     description: >-
-      Airways Airsports are based in the Peak District and offer a wide range of
-      hang-gliding and paragliding courses, on both winch and aerotow.
+      Elevate Paragliding provide a range of paragliding courses tailored to
+      different skill levels whether that is beginner training, intermediate
+      skill development, or advanced flying techniques. 
 
 
-      For more information, see: [www.airways-airsports.com](http://www.airways-airsports.com/)
+
+
+      The school can be contacted via phone at +44 7401 889015 or through their website at www.elevateparagliding.co.uk. <!--StartFragment-->
+
+
+      ![Elevate Paragliding Courses](https://elevateparagliding.uk/assets/img/branding/elevate-logo-landscape.png)
+
+
+      <!--EndFragment-->
 ---
-W﻿e are blessed with a few schools at the LMSC.\
+W﻿e are blessed with a two great schools at the LMSC.\
 \
-Any school wishing to complete the final stages of CP training at the Long Mynd must comply with the prevailing rules of the club.\
-\
-The currently prevailing rules are available [here](https://longmynd.org/img/long_mynd_site_rules_for_training_v1_1_2026.pdf).
+Any school wishing to complete the final stages of CP training at the Long Mynd must comply with the prevailing rules of the club.
